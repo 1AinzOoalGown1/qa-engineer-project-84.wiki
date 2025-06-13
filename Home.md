@@ -1,1 +1,1 @@
-# Чек лист функциональное тестирование: [https://checklists.expert/checklist/120453-testirovanie-hekslet-stora](https://checklists.expert/checklist/120453-testirovanie-hekslet-stora)
+# Чек лист тестирования: [https://checklists.expert/checklist/120453-testirovanie-hekslet-stora](https://checklists.expert/checklist/120453-testirovanie-hekslet-stora)
